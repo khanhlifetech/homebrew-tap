@@ -1,6 +1,6 @@
 cask "health-mcp" do
-  version "0.1.0"
-  sha256 "fc79cf35f488856558b03598462d68bfde655c4f7eb9d28e5d74dc4a2e991bae"
+  version "0.1.1"
+  sha256 "00cfeecf73a750d828627251942d87b349e7eb88ccef237fe8cc4ec6da0345f9"
 
   url "https://github.com/khanhlifetech/health-mcp-releases/releases/download/v#{version}/Health-MCP-#{version}.dmg"
   name "Health MCP"
